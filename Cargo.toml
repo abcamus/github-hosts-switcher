@@ -1,0 +1,9 @@
+[package]
+name = "github-hosts-switcher"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+reqwest = { version = "0.12", features = ["blocking"] }
+anyhow = "1.0"
+chrono = "0.4"
